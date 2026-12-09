@@ -13,4 +13,3 @@ Actions.
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://statiqq-dev.github.io/devops-docs/`.
-[Несуществующая страница](missing-page.md)
